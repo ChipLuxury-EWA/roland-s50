@@ -4,6 +4,8 @@ Links found during research. Single-page sources get a short summary (our own no
 
 ## ROM / firmware
 
+Third-party pages are not affiliated with this project; check what you download.
+
 ### Using the built in ROM monitor of the S-50
 https://homepages.uni-regensburg.de/~hep09515/keyboards/s-50/s-50rom-monitor.html
 - Hold `0` at power-on: enters ROM monitor. Video blank, panel display dim. Talk to it over MIDI as a terminal.
@@ -17,14 +19,15 @@ https://homepages.uni-regensburg.de/~hep09515/keyboards/s-50/s-50rom-monitor.htm
 https://llamamusic.com/docs/synth_binaries/synth_binaries.html
 - S-50 v1.21 EPROM (Main board IC64 + IC65, 27128, orig. NEC D27128D-2 / Intel P27128A-2), OneDrive download. Change Vpp before burning.
 - S-550 v2.02 (IC3 + IC6). Version check: CRT + system disk 1.01–1.09, FUNCTION → P1 → SHIFT → 1 → ENTER.
-- Not downloaded. Not checked against MAME's CRC 9a911016.
+- MAME expects the S-50 boot ROM with CRC32 9a911016; compare your copy.
 
 ### llamamusic: Backing up synth and sampler EPROMs
 https://llamamusic.com/docs/synth_binaries/EPROM_how_to.html
 - How-to for reading and burning EPROMs. Not read yet.
 
 ## General S-50 / S-550 resources
-- llamamusic S-50 info: https://llamamusic.com/s50s550/sinfo.html
+- System disks and boot disk instructions: https://llamamusic.com/s50s550/sinfo.html
+- Roland Museum S-50 downloads: http://www.rolandmuseum.de/synth/html/S50/Roland_S50_downloads.php?l=d
 - llamamusic S-50/S-550 updates archive (mentions a 2024 write-up on hidden test modes): https://llamamusic.com/s50s550/s50s550_updates_archive.html
 - llamamusic S-550 DIY / ROM notes: https://llamamusic.com/s50s550/DIY_page.html#ROMS
 - Wikipedia: https://en.wikipedia.org/wiki/Roland_S-50
