@@ -24,6 +24,8 @@ A community effort to keep the vintage Roland S-50 sampler (1986/87) easy to mai
 - [Scripts](scripts/) (Ghidra, MAME)
 
 ## Get involved
+Working with an AI agent? Point it at [AGENTS.md](AGENTS.md).
+
 Ideas, corrections and test reports from S-50 owners are very welcome: open an issue.
 
 ## Disclaimer
