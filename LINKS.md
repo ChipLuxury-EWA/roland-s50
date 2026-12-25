@@ -10,20 +10,12 @@ Third-party pages are not affiliated with this project; check what you download.
 https://homepages.uni-regensburg.de/~hep09515/keyboards/s-50/s-50rom-monitor.html
 - Hold `0` at power-on: enters ROM monitor. Video blank, panel display dim. Talk to it over MIDI as a terminal.
 - No echo, uppercase only, params are 4 hex digits with no spaces.
-- Commands: `/` back to main loop · `M` monitor version · `R addr count` dump memory · `W addr count` write bytes from terminal to memory
-  · `I addr count byte` fill · `B` no-op · `G addr word` jump to addr with register $1E = word.
-- Addresses: 2080 = CPU reset (`G20800000` restarts the sampler) · 02D4 = reset peripherals like power-on · 013F = monitor main loop.
-- The author dumped the EPROM over MIDI with a modified system disk (no details or downloads given). Includes an Atari ST BASIC terminal program.
 
 ### llamamusic: Synth & Sampler Firmware
 https://llamamusic.com/docs/synth_binaries/synth_binaries.html
 - S-50 v1.21 EPROM (Main board IC64 + IC65, 27128, orig. NEC D27128D-2 / Intel P27128A-2), OneDrive download. Change Vpp before burning.
 - S-550 v2.02 (IC3 + IC6). Version check: CRT + system disk 1.01–1.09, FUNCTION → P1 → SHIFT → 1 → ENTER.
 - MAME expects the S-50 boot ROM with CRC32 9a911016; compare your copy.
-
-### llamamusic: Backing up synth and sampler EPROMs
-https://llamamusic.com/docs/synth_binaries/EPROM_how_to.html
-- How-to for reading and burning EPROMs. Not read yet.
 
 ## General S-50 / S-550 resources
 - System disks and boot disk instructions: https://llamamusic.com/s50s550/sinfo.html

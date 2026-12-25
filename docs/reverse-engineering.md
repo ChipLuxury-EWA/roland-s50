@@ -22,13 +22,6 @@ Working notes. Nothing here has been verified on real hardware over MIDI yet.
   B2 and B3 → 0x8000 overlays (banks); B3 calls ROM 0x0000-0x3FFF heavily. Confirm via Ghidra disassembly.
 - Use Ghidra headless (`<ghidra>/support/analyzeHeadless`, processor `MCS96:LE:16:default`).
 
-## Boot ROM
-- Self-dump (preferred): built-in ROM monitor. Hold `0` at power-on, then talk over MIDI (uppercase, no echo):
-  `R aaaa cccc` dump, `W` write, `I` fill, `G aaaa wwww` jump, `M` version. Monitor main loop 013F, CPU reset 2080.
-  Source: homepages.uni-regensburg.de/~hep09515/keyboards/s-50/s-50rom-monitor.html
-  This monitor is also a ready-made channel for Claude ↔ S-50 over MIDI.
-
-
 ## Ghidra results
 - Headless works: `analyzeHeadless <proj> <name> -import <bin> -processor MCS96:LE:16:default -loader BinaryLoader -loader-baseAddr <base> -noanalysis -scriptPath scripts/ghidra -postScript Dump.java` (env `JAVA_HOME`, `OUTF`). Scripts: `scripts/ghidra/` (Dump.java = full listing, S50Stats.java = stats).
 - **B1 → 0x4000 CONFIRMED.** Starts with `LJMP 0x4243` (init at 0x4243). All 62 calls out of the block go to a **ROM API jump table at 0x0400–0x056E** (LJMP entries 3 bytes apart; 0x051A is the most used). It does bank switching via `STB R72,0xC000` (init: R72=0x40 → bank 1, then zeroes 0x8000–0xBFFF, so bank 1 = RAM workspace).  Listing: 1252 instructions; flow-only, data areas not yet split.

@@ -27,6 +27,6 @@ A community effort to keep the vintage Roland S-50 sampler (1986/87) easy to mai
 Ideas, corrections and test reports from S-50 owners are very welcome: open an issue.
 
 ## Disclaimer
-This is an unofficial, non-commercial hobby project. It is not affiliated with or endorsed by Roland Corporation. "Roland" and "S-50" are trademarks of Roland Corporation. This repository does not include Roland's firmware, system disks or manuals; see [LINKS.md](LINKS.md) for Roland's official downloads and community sites, or dump the ROM from your own unit. Use everything here at your own risk.
+This is an unofficial, non-commercial hobby project. It is not affiliated with or endorsed by Roland Corporation. "Roland" and "S-50" are trademarks of Roland Corporation. This repository does not include Roland's firmware, system disks or manuals; see [LINKS.md](LINKS.md) for Roland's official downloads and community sites. Use everything here at your own risk.
 
 If you want anything here removed, please open an issue and it will be taken down.

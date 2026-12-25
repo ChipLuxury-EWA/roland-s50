@@ -75,7 +75,7 @@ Safety: write tools support `dry_run`. Destructive or heavy tools (write_wave, i
 ## 6. Test plan
 1. Unit tests for the codec (nibbles, checksum, address math) against known messages.
 2. Mock device built from `S50SU20.OUT` data.
-3. MAME emulation (boots to PLAY with a ROM dump from your own unit). ❓ Check whether the S-50 MIDI port is wired in the MAME driver, and bridge it to a virtual port.
+3. MAME emulation (boots to PLAY with the boot ROM (see ../LINKS.md)). ❓ Check whether the S-50 MIDI port is wired in the MAME driver, and bridge it to a virtual port.
 4. Real hardware via the Linux server.
 
 ## 7. Open items, to finish before development
