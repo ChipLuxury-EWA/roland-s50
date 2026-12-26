@@ -22,6 +22,7 @@ A community effort to keep the vintage Roland S-50 sampler (1986/87) easy to mai
 - [SysEx parameter map](docs/sysex_map.md)
 - [Links, including Roland's official downloads](LINKS.md)
 - [Scripts](scripts/) (Ghidra, MAME)
+- [Other samplers in MAME: S-550, S-220, MKS-100](other-samplers/) (separate from the S-50 work)
 
 ## Get involved
 Working with an AI agent? Point it at [AGENTS.md](AGENTS.md).
